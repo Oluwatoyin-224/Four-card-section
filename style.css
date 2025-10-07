@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+::root{
+ --c-Red: hsl(0, 78%, 62%);
+ --c-Cyan: hsl(180, 62%, 55%);
+ --c-Orange: hsl(34, 97%, 64%);
+ --c-Blue: hsl(212, 86%, 64%);
+ --c-Grey500: hsl(234, 12%, 34%);
+ --c-Grey400: hsl(212, 6%, 44%);
+ --c-White: hsl(0, 0%, 100%);
+}
+body{
+ background: black;
+ font-family: Poppins, sans-serif;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+  /*hsl(0, 0%, 100%);*/
+ height: 100vh;
+ flex-direction: column;
+}
+.container{
+ background-color:hsl(0, 0%, 100%); ;
+ max-width: 1440px;
+ text-align: center;
+ padding: 50px;
+}
+h1{
+ color:hsl(212, 6%, 44%);
+ font-weight: 400;
+}
+h2{
+ color: #2c2c54;
+ font-weight: 700;
+  margin-top: 8px;
+}
+p {
+ color: #7a7a7a;
+ margin-top: 10px;
+ font-size: 14px;
+ }
+.card-container {
+ display: flex;
+ flex-wrap: wrap;
+ justify-content: center;
+ gap: 25px;
+ margin-top: 40px;
+ }
+     .card {
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+      width: 330px;
+      padding: 25px;
+      text-align: left;
+      position: relative;
+      transition: all 0.3s ease;
+    }
+        .card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 4px;
+      width: 100%;
+      border-radius: 8px 8px 0 0;
+    }
+
+    .card:nth-child(1)::before {
+      background-color: #2dd4bf; /* teal */
+    }
+
+    .card:nth-child(2)::before {
+      background-color: #f43f5e; /* red */
+    }
+
+    .card:nth-child(3)::before {
+      background-color: #60a5fa; /* blue */
+    }
+
+    .card:nth-child(4)::before {
+      background-color: #f59e0b; /* orange */
+    }
+
+    .card h3 {
+      margin-top: 10px;
+      color: #2c2c54;
+      font-size: 16px;
+    }
+
+    .card p {
+      font-size: 13px;
+      color: #7a7a7a;
+      margin-top: 8px;
+    }
+
+    .card img {
+      width: 35px;
+      height: 35px;
+      position: absolute;
+      bottom: 20px;
+      right: 20px;
+    } 
+    
